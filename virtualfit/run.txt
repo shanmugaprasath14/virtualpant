@@ -1,0 +1,8 @@
+cd virtualfit       
+
+python.exe app.py
+
+
+cd virtualfit       
+ npm run dev                       
+                                                                            

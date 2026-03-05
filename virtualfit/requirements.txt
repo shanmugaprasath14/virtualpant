@@ -1,0 +1,9 @@
+flask>=3.0.0
+flask-cors>=4.0.0
+mediapipe==0.10.9
+opencv-python>=4.9.0
+numpy>=1.26.0
+Pillow>=10.2.0
+rembg>=2.0.57
+onnxruntime>=1.17.0
+protobuf==3.20.
